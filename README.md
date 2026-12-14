@@ -6,7 +6,6 @@ A full-stack web application for recording daily blood glucose readings and view
 Built as a technical assessment for the Junior Full Stack Developer – JavaScript & AI position at Kenpath.
 
 ## Features
-
 ### User Authentication
 
 - Register with name, email, and password
